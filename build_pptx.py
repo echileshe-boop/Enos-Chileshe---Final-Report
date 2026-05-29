@@ -590,7 +590,69 @@ add_text(s7, "FSIO Cohort · 2026",
          size=11, color=GREY_TEXT)
 
 
+# ══════════════════════════════════════════════════════════════════════════════
+# SLIDE 8 — Sources
+# ══════════════════════════════════════════════════════════════════════════════
+s8 = prs.slides.add_slide(blank_layout)
+add_rect(s8, 0, 0, SLIDE_W, SLIDE_H, fill=WHITE)
+green_header(s8, "Sources")
+
+sources = [
+    (
+        "International Growth Centre (IGC)",
+        "\"How to unlock Zambia's agricultural potential\" · theigc.org · 2023",
+        "Tractor ownership (0.2%), agri credit to large-scale producers (85%), "
+        "maize share of crop output (70%), yield gap, fertiliser prices, "
+        "climate vulnerability of smallholders (75%), arable land utilisation (15%).",
+    ),
+    (
+        "World Bank Open Data",
+        "data.worldbank.org",
+        "Labour force in agriculture (% of total) · Agriculture value added (% of GDP) · "
+        "Arable land (% of land area & sq. km) — used for all regional comparisons "
+        "across Zambia, Malawi, Tanzania, Mozambique, Zimbabwe, Angola, Congo DR.",
+    ),
+    (
+        "Author's own calculation",
+        "Based on World Bank data above",
+        "Output-per-worker index computed as: Agriculture % of GDP ÷ Agriculture % of "
+        "labour force, for each country. Zambia scores 5.1 vs Malawi's 39 — an 8× gap.",
+    ),
+    (
+        "Food and Agriculture Organisation (FAO) / SADC",
+        "fao.org · sadc.int",
+        "Zambia's irrigation potential — cited as highest in the SADC region, "
+        "yet less than 5% currently activated.",
+    ),
+]
+
+for i, (org, ref, claims) in enumerate(sources):
+    sy = Inches(0.85) + i * Inches(1.55)
+    # left accent bar
+    add_rect(s8, Inches(0.25), sy, Inches(0.06), Inches(1.35), fill=GREEN_H)
+    # org name
+    add_text(s8, org,
+             Inches(0.42), sy + Inches(0.05), Inches(12.5), Inches(0.32),
+             size=13, bold=True, color=DARK_TEXT)
+    # reference / URL line
+    add_text(s8, ref,
+             Inches(0.42), sy + Inches(0.36), Inches(12.5), Inches(0.25),
+             size=10, italic=True, color=GREEN_H)
+    # claims covered
+    add_text(s8, f"Covers: {claims}",
+             Inches(0.42), sy + Inches(0.60), Inches(12.5), Inches(0.65),
+             size=9, color=GREY_TEXT)
+    # divider
+    if i < len(sources) - 1:
+        add_rect(s8, Inches(0.25), sy + Inches(1.42), Inches(12.8), Inches(0.01),
+                 fill=RGBColor(0xDD, 0xDD, 0xDD))
+
+add_text(s8, "FSIO Cohort · 2026",
+         Inches(0.25), Inches(7.1), Inches(5), Inches(0.3),
+         size=10, color=GREY_TEXT)
+
+
 # ── Save ─────────────────────────────────────────────────────────────────────
-out = r"c:\Users\echileshe\Desktop\Enos Chileshe ppx\Zambia_Agriculture_Analysis_v3.pptx"
+out = r"c:\Users\echileshe\Desktop\Enos Chileshe ppx\Zambia_Agriculture_Analysis_v4.pptx"
 prs.save(out)
 print(f"Saved: {out}")

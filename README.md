@@ -14,13 +14,14 @@ Zambia employs 57% of its labour force in agriculture yet generates only 3% of G
 ## Repository Contents
 | File | Description |
 |------|-------------|
-| `Zambia_Agriculture_Analysis_Final version.pptx` | Final deliverable — submit this |
-| `Zambia_Agriculture_Analysis_version 1.pptx` | First build (initial layout) |
-| `Zambia_Agriculture_Analysis_version 2.pptx` | Second build (overview layout fixes) |
-| `Zambia_Agriculture_Original.pptx` | Original Power BI export used as reference |
+| `Zambia_Agriculture_FINAL.pptx` | **Final deliverable — submit this** (includes Sources slide) |
+| `Zambia_Agriculture_v4_Bar_Labels_Fix.pptx` | v4 — bar chart label positioning fixed |
+| `Zambia_Agriculture_v3_Bar_Charts_Fix.pptx` | v3 — bar chart spacing fixed |
+| `Zambia_Agriculture_v2_Layout_Fix.pptx` | v2 — overview slide layout fixed |
+| `Zambia_Agriculture_v1_Original.pptx` | v1 — initial build |
 | `build_pptx.py` | Python script (python-pptx) that generated all versions |
-| `Zambia_Agriculture_.pdf` | Source PDF — slide-by-slide reference from Power BI report |
-| `Analysis.pbix` | Original Power BI report file |
+| `Zambia_Agriculture_PowerBI_Export.pdf` | Source PDF — slide-by-slide reference from Power BI report |
+| `Zambia_Agriculture_PowerBI_Report.pbix` | Original Power BI report file |
 
 ## How the PPTX Was Built
 The presentation was built programmatically using **Claude Code** and the `python-pptx` library.  
